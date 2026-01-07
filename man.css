@@ -1,15 +1,30 @@
-h1 {
-    color: aqua;
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: gold;
+    text-align: center;
+}
+.navbar {
     background-color: black;
-    border: 5px solid blue;
-    font-family: 'Courier New';
-    font-size: 45px;
+    padding: 20px;
 }
 
-p {
-    color: brown;
-    background-color: black;
-    border: 5px solid violet;
-    font-family: 'Arial';
-    font-size: 20px;
+.menu {
+    list-style: none;
+}
+
+.item {
+    display: inline;
+    margin: 15px;
+}
+
+.item a {
+    color: white;
+    text-decoration: none;
+}
+.title {
+    margin-top: 40px;
+}
+
+.text {
+    font-size: 18px;
 }
